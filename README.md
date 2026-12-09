@@ -12,6 +12,7 @@ The code evaluates and compares the output sequences for four different combinat
 
 ### In the github repository, there are four sage files support the above combinations:
 
+```
 Fibo2GaloisF_IterativeOutputFn_SimpleInitState.sage
 
 Fibo2GaloisF_SimpleOutputFn_IterativeInitState.sage
@@ -19,7 +20,7 @@ Fibo2GaloisF_SimpleOutputFn_IterativeInitState.sage
 Fibo2GaloisF_SimpleOutputFn_SimpleInitState.sage
 
 Fibo2GaloisF_IterativeOutputFn_SimpleInitState.sage
-
+```
 
 
 
@@ -34,7 +35,7 @@ The primary objective of the implementation is to compare the output sequences g
 ### In the github repository, the corresponding sage file is:
 
 ```
-FFibo2GaloisG_IterativeOutputFn_SimpleInitState.sage
+Fibo2GaloisG_IterativeOutputFn_SimpleInitState.sage
 ```
 
 All programs run on SageMath version 10.7, Release Date: 2025-08-09.
