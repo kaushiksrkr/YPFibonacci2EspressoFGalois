@@ -10,7 +10,7 @@ The code evaluates and compares the output sequences for four different combinat
 
 
 
-In the github repository, there are four sage files support the above combinations:
+### In the github repository, there are four sage files support the above combinations:
 
 Fibo2GaloisF_IterativeOutputFn_SimpleInitState.sage
 
